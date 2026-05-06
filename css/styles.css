@@ -1,0 +1,124 @@
+:root {
+  color-scheme: light;
+  --warm: #f7a072;
+  --warm-light: #fff2ea;
+  --soft: #ffd8b8;
+  --soft-secondary: #f9efe3;
+  --text-dark: #2e2a25;
+  --muted: #5e534c;
+}
+
+body {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--text-dark);
+  background: #fff;
+}
+
+.hero {
+  background: radial-gradient(circle at top left, rgba(247, 160, 114, 0.3), transparent 28%),
+              radial-gradient(circle at bottom right, rgba(255, 216, 184, 0.35), transparent 25%),
+              linear-gradient(180deg, #ff7b3a 0%, #fb9c6a 100%);
+  min-height: 70vh;
+}
+
+.eyebrow {
+  display: inline-block;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-weight: 700;
+  opacity: 0.9;
+}
+
+.info-card,
+.resource-card,
+.step-card,
+.principle-card,
+.concept-map {
+  background: white;
+}
+
+.info-card h3,
+.resource-card h3,
+.step-card h3,
+.principle-card h3,
+.concept-map h3 {
+  color: #4a2f1b;
+}
+
+.info-card p,
+.resource-card p,
+.step-card p,
+.principle-card p {
+  color: var(--muted);
+}
+
+.info-card,
+.resource-card,
+.step-card,
+.principle-card,
+.concept-map {
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.map-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.map-node {
+  border-radius: 1.25rem;
+  padding: 1rem;
+  text-align: center;
+  font-weight: 600;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.05);
+}
+
+.bg-warm {
+  background: #ffb48f;
+  color: #592f1c;
+}
+
+.bg-soft {
+  background: #fff1e2;
+  color: #4a2f1b;
+}
+
+.bg-soft-secondary {
+  background: var(--soft-secondary);
+}
+
+.bg-warm-light {
+  background: var(--warm-light);
+}
+
+.step-card,
+.principle-card {
+  background: #fff;
+}
+
+.step-number {
+  display: inline-flex;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  background: #ff9f6c;
+  color: #fff;
+  margin-bottom: 1rem;
+}
+
+.footer {
+  background: #4a2f1b;
+}
+
+@media (max-width: 767px) {
+  .hero {
+    min-height: 55vh;
+  }
+}
